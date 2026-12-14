@@ -18,12 +18,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
-    {
-      url: `${baseUrl}join-IEEE-WIE`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
+   {
+  url: `${baseUrl}join-ieee`,
+  lastModified: new Date(),
+  changeFrequency: 'monthly',
+  priority: 0.8,
+},
+{
+  url: `${baseUrl}registration`,
+  lastModified: new Date(),
+  changeFrequency: 'monthly',
+  priority: 0.7,
+},
+{
+  url: `${baseUrl}certificates`,
+  lastModified: new Date(),
+  changeFrequency: 'monthly',
+  priority: 0.7,
+},
   ]
 
   // Dynamic event pages
