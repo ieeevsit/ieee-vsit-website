@@ -237,11 +237,6 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, hideJoinButton = false, cus
   </svg>
 </button>
 
-              Our Societies
-              <svg className="ml-1 w-3 h-3 lg:w-4 lg:h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-              </svg>
-            </span>
             {societiesOpen && (
               <div
                 className="absolute left-0 mt-2 w-56 bg-black border border-gray-700 rounded-lg shadow-lg z-50"
@@ -278,30 +273,19 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, hideJoinButton = false, cus
         ))}
         {/* Our Societies Dropdown (Mobile) */}
         <div className="border-b border-gray-700/30">
-          <span
-            className="block w-full text-left py-4 px-6 text-lg hover:bg-gray-800/80 cursor-pointer select-none text-white transition-colors touch-manipulation"
+          <button
+            type="button"
+            className="block w-full text-left py-4 px-6 text-lg hover:bg-gray-800/80 cursor-pointer select-none text-white transition-colors touch-manipulation bg-transparent border-0"
             style={{ fontSize: '1.125rem', letterSpacing: '0.01em', minHeight: '56px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}
             onClick={handleMobileSocietiesClick}
-            tabIndex={0}
-            role="button"
             aria-haspopup="true"
             aria-expanded={mobileSocietiesOpen}
           >
-            
-<button
-  type="button"
-  className="block w-full text-left py-4 px-6 text-lg hover:bg-gray-800/80 cursor-pointer select-none text-white transition-colors touch-manipulation bg-transparent border-0"
-  style={{ fontSize: '1.125rem', letterSpacing: '0.01em', minHeight: '56px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}
-  onClick={handleMobileSocietiesClick}
-  aria-haspopup="true"
-  aria-expanded={mobileSocietiesOpen}
->
-  <span>Our Societies</span>
-  <svg className={`w-5 h-5 transform transition-transform ${mobileSocietiesOpen ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-    <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-  </svg>
-</button>
-
+            <span>Our Societies</span>
+            <svg className={`w-5 h-5 transform transition-transform ${mobileSocietiesOpen ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
           {mobileSocietiesOpen && (
             <div className="bg-black/95">
               <a
